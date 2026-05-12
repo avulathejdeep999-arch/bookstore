@@ -1,0 +1,85 @@
+.card {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  border-color: gray;
+  border-width: 1px;
+  border-style: solid;
+  padding: 20px;
+  max-height: 350px;
+  gap: 30px;
+  margin: 20px;
+  text-decoration: none;
+}
+.book-img {
+  width: 200px;
+  height: 300px;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.button-icons-cont {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+.icons {
+  display: flex;
+  gap: 10px;
+}
+.icons-bg {
+  padding: 5px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  color: darkgold;
+  box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+.icon {
+  height: 25px;
+  width: 25px;
+}
+.icons-cont {
+  display: flex;
+  gap: 10px;
+}
+.add-to-cart-btn {
+  background-color: #03045e;
+  color: #90e0ef;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.add-to-cart-btn:hover {
+  background-color: #0077b6;
+  color: white;
+}
+.stars {
+  color: rgb(255, 132, 0);
+}
+.card-text h3 {
+  color: #457b9d;
+  font-weight: bold;
+}
+.card-text h1 {
+  color: #1d3557;
+}
+.stars-cont {
+  color: gold;
+}
+.remove-underline {
+  text-decoration: none;
+}
+.card-para {
+  color: black;
+}
+h4 {
+  color: black;
+}
