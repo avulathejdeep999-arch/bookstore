@@ -7,10 +7,10 @@ const Header = () => {
     <header>
       <nav>
         <div className="logo-container">
-          <img src="https://img.pikbest.com/png-images/20241016/creative-book-logo-vector-design_10968791.png!sw800" />
+          <img src="https://static.vecteezy.com/system/resources/thumbnails/049/571/607/small_2x/illustration-of-an-open-book-on-the-middle-page-png.png" />
           <p className="Logo-Text">
             <Link to="/" className="Logo-Text">
-              Booksy{" "}
+              BookShelf{" "}
             </Link>
           </p>
         </div>

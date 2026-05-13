@@ -1,4 +1,4 @@
-import Header from "../Header";
+import Header from "../header";
 import "./index.css";
 import { useNavigate } from "react-router";
 const Home = () => {
